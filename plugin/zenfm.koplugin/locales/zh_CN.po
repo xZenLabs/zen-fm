@@ -766,7 +766,7 @@ msgid "{{current}} of {{total}}"
 msgstr "{{current}} / {{total}}"
 
 msgid "{{name}} already exists in this folder. Do you want to overwrite it or create a duplicate?"
-msgstr "此文件夹中已有 {{name}}。要覆盖文件，还是创建副本？"
+msgstr "此文件夹中已有 {{name}}。要覆盖，还是创建副本？"
 
 msgid "{{name}} already exists. Apply this choice to all conflicts in this upload."
 msgstr "{{name}} 已存在。是否将此选择应用到本次上传的所有冲突？"
