@@ -406,7 +406,7 @@ msgid "Paste"
 msgstr "粘贴"
 
 msgid "Peer receive folder: "
-msgstr "接收文件夹："
+msgstr "本机接收文件夹："
 
 msgid "Personal API token"
 msgstr "个人 API 令牌"
