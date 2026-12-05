@@ -60,6 +60,12 @@ msgstr "Android 配套应用在 30 秒内未返回新的 %s 结果。"
 msgid "Another ZenFM Android request is still pending."
 msgstr "另一个 ZenFM Android 请求仍在处理中。"
 
+msgid "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?"
+msgstr "确定要将 <filename>{{name}}</filename> 复制到 <path>{{destination}}</path> 吗？"
+
+msgid "Are you sure you want to copy the files to <path>{{destination}}</path>?"
+msgstr "确定要将这些文件复制到 <path>{{destination}}</path> 吗？"
+
 msgid "Are you sure you want to move <filename>{{name}}</filename> to <path>{{destination}}</path>?"
 msgstr "确定要将 <filename>{{name}}</filename> 移动到 <path>{{destination}}</path> 吗？"
 
@@ -86,6 +92,12 @@ msgstr "校验和"
 
 msgid "Choose a folder within ZenFM Home."
 msgstr "请在 ZenFM 主页范围内选择一个文件夹。"
+
+msgid "Choose receive folder"
+msgstr "选择接收文件夹"
+
+msgid "Choose startup directory"
+msgstr "选择启动目录"
 
 msgid "Clear find"
 msgstr "清除查找内容"
@@ -132,6 +144,9 @@ msgstr "正在复制 {{copied}} / {{total}} — {{progress}}%"
 msgid "Could not create a secure ZenFM Send request."
 msgstr "无法创建安全的 ZenFM 发送请求。"
 
+msgid "Could not create the ZenFM Received folder."
+msgstr "无法创建 ZenFM Received 文件夹。"
+
 msgid "Could not read the Android companion result"
 msgstr "无法读取 Android 配套应用的返回结果"
 
@@ -146,6 +161,9 @@ msgstr "创建临时链接，无需暴露你的所有者会话。"
 
 msgid "Create token"
 msgstr "创建令牌"
+
+msgid "Current folder"
+msgstr "当前文件夹"
 
 msgid "Current password"
 msgstr "当前密码"
@@ -177,11 +195,23 @@ msgstr "目标文件夹"
 msgid "Destination path"
 msgstr "目标路径"
 
+msgid "Device name"
+msgstr "设备名称"
+
+msgid "Device name is invalid."
+msgstr "设备名称无效。"
+
+msgid "Device name: "
+msgstr "设备名称："
+
 msgid "Discard"
 msgstr "放弃更改"
 
 msgid "Download"
 msgstr "下载"
+
+msgid "Duplicate"
+msgstr "创建副本"
 
 msgid "Edit"
 msgstr "编辑"
@@ -227,6 +257,9 @@ msgstr "完成设置"
 
 msgid "Folder name"
 msgstr "文件夹名称"
+
+msgid "Folder opened after sign-in."
+msgstr "登录后打开的文件夹。"
 
 msgid "General"
 msgstr "常规"
@@ -354,6 +387,12 @@ msgstr "打开"
 msgid "Optional password"
 msgstr "密码（可选）"
 
+msgid "Overwrite"
+msgstr "覆盖"
+
+msgid "Overwrite files without confirmation when uploading"
+msgstr "上传时直接覆盖文件，无需确认"
+
 msgid "Password"
 msgstr "密码"
 
@@ -365,6 +404,9 @@ msgstr "密码保护"
 
 msgid "Paste"
 msgstr "粘贴"
+
+msgid "Peer receive folder: "
+msgstr "本机接收文件夹："
 
 msgid "Personal API token"
 msgstr "个人 API 令牌"
@@ -386,6 +428,9 @@ msgstr "上一个匹配"
 
 msgid "Queued · {{name}}"
 msgstr "排队中 · {{name}}"
+
+msgid "Receive with ZenFM"
+msgstr "使用 ZenFM 接收"
 
 msgid "Received %s in %s"
 msgstr "已收到 %s，用时 %s"
@@ -462,11 +507,20 @@ msgstr "已保存。重启 ZenFM 后生效。"
 msgid "Saved. The default directory was reset to Home. Restart ZenFM to apply the change."
 msgstr "已保存。默认目录已重置为主页。重启 ZenFM 后生效。"
 
+msgid "Saved. The startup directory was reset to Home. Restart ZenFM to apply the change."
+msgstr "已保存。启动目录已重置为主目录。请重启 ZenFM 以应用更改。"
+
+msgid "Scroll to bottom"
+msgstr "滚动到底部"
+
 msgid "Search results"
 msgstr "搜索结果"
 
 msgid "Search this folder"
 msgstr "搜索此文件夹"
+
+msgid "Select this folder"
+msgstr "选择此文件夹"
 
 msgid "Send with ZenFM"
 msgstr "用 ZenFM 发送"
@@ -527,6 +581,9 @@ msgstr "出错了"
 
 msgid "Start ZenFM"
 msgstr "启动 ZenFM"
+
+msgid "Startup directory"
+msgstr "启动目录"
 
 msgid "Status and address"
 msgstr "状态与地址"
@@ -591,6 +648,9 @@ msgstr "解锁"
 msgid "Update"
 msgstr "更新"
 
+msgid "Updates"
+msgstr "更新"
+
 msgid "Upload"
 msgstr "上传"
 
@@ -618,11 +678,23 @@ msgstr "请使用以 / 开头的绝对路径。"
 msgid "Use at least 7 characters."
 msgstr "至少使用 7 个字符。"
 
+msgid "Use device name as browser tab title"
+msgstr "使用设备名称作为浏览器标签页标题"
+
 msgid "Use unencrypted HTTP"
 msgstr "使用未加密的 HTTP"
 
+msgid "Use ZenFM Received folder"
+msgstr "使用 ZenFM Received 文件夹"
+
 msgid "Version"
 msgstr "版本"
+
+msgid "View address/QR code"
+msgstr "查看网址／二维码"
+
+msgid "Waiting for a ZenFM sender…"
+msgstr "正在等待 ZenFM 发送端…"
 
 msgid "Warning: advanced root mode exposes the entire filesystem, including ZenFM state and certificates."
 msgstr "警告：高级根模式会暴露整个文件系统，包括 ZenFM 的状态和证书。"
@@ -692,6 +764,9 @@ msgstr "已选择 {{count}} 项"
 
 msgid "{{current}} of {{total}}"
 msgstr "{{current}} / {{total}}"
+
+msgid "{{name}} already exists in this folder. Do you want to overwrite it or create a duplicate?"
+msgstr "此文件夹中已有 {{name}}。要覆盖，还是创建副本？"
 
 msgid "{{name}} already exists. Apply this choice to all conflicts in this upload."
 msgstr "{{name}} 已存在。是否将此选择应用到本次上传的所有冲突？"
