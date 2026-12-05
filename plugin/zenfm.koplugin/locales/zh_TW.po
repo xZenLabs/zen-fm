@@ -670,7 +670,7 @@ msgid "Uploading · {{completed}} of {{count}} files complete · {{name}}"
 msgstr "正在上傳 · 已完成 {{completed}} / {{count}} 個檔案 · {{name}}"
 
 msgid "Use Advanced root to expose /. Custom roots cannot contain . or .. components."
-msgstr "若要開放存取 /，請使用高階根目錄模式。自訂根目錄的路徑不得包含 . 或 ..。"
+msgstr "若要存取裝置的根目錄 /，請開啟「根目錄：開放存取 /」。自訂根目錄的路徑中，任何一段都不能是 . 或 ..。"
 
 msgid "Use an absolute path beginning with /."
 msgstr "請使用以 / 開頭的絕對路徑。"
