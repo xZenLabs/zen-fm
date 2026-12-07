@@ -959,7 +959,7 @@ func (r *Root) commitTempLocked(parent *os.Root, temporary, destination string, 
 
 // PublishTemporary atomically moves a regular file from a private Root into
 // the served tree when both roots are on the same filesystem. A false moved
-// result tells the caller to use a streaming cross-filesystem fallback; the
+// result tells the caller to stream into a temporary file in the destination; the
 // source remains untouched in that case.
 func (r *Root) PublishTemporary(sourceRoot *os.Root, source, destination string, overwrite bool) (bool, error) {
 	if sourceRoot == nil || source == "" || source == "." || strings.Contains(source, "/") || strings.Contains(source, "\\") {
@@ -1007,7 +1007,7 @@ func (r *Root) PublishTemporary(sourceRoot *os.Root, source, destination string,
 	if errors.Is(err, syscall.EXDEV) {
 		return false, nil
 	}
-	if !overwrite && errors.Is(err, errRenameNoReplaceUnsupported) {
+	if !overwrite && (errors.Is(err, errRenameNoReplaceUnsupported) || errors.Is(err, syscall.EPERM)) {
 		err = r.linkForMove(sourceRoot, source, parent, base)
 		if err == nil {
 			_ = sourceRoot.Remove(source)
@@ -1027,7 +1027,9 @@ func (r *Root) PublishTemporary(sourceRoot *os.Root, source, destination string,
 		}
 		err = renameReplace(sourceRoot, source, parent, base)
 	}
-	if errors.Is(err, errRenameNoReplaceUnsupported) || errors.Is(err, syscall.EXDEV) {
+	// Some mounts reject moves from the staging directory but allow a
+	// temporary file created in the destination directory to be renamed.
+	if errors.Is(err, errRenameNoReplaceUnsupported) || errors.Is(err, syscall.EXDEV) || errors.Is(err, syscall.EPERM) {
 		return false, nil
 	}
 	if errors.Is(err, fs.ErrExist) {
