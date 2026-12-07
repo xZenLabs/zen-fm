@@ -198,6 +198,16 @@ func TestPublishTemporaryReportsCrossFilesystemFallback(t *testing.T) {
 }
 
 func TestPublishTemporaryUsesPortableSameFilesystemRename(t *testing.T) {
+	t.Run("unsupported", func(t *testing.T) {
+		testPublishTemporaryPortableRename(t, errRenameNoReplaceUnsupported)
+	})
+	t.Run("operation not permitted", func(t *testing.T) {
+		testPublishTemporaryPortableRename(t, syscall.EPERM)
+	})
+}
+
+func testPublishTemporaryPortableRename(t *testing.T, renameErr error) {
+	t.Helper()
 	r, _ := testRoot(t, Options{})
 	internal, _, err := r.OpenInternalDirectory(".zenfm-internal-uploads")
 	if err != nil {
@@ -219,7 +229,7 @@ func TestPublishTemporaryUsesPortableSameFilesystemRename(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	r.renameForMove = func(*os.Root, string, *os.Root, string, bool) error { return errRenameNoReplaceUnsupported }
+	r.renameForMove = func(*os.Root, string, *os.Root, string, bool) error { return renameErr }
 	r.linkForMove = func(*os.Root, string, *os.Root, string) error { return syscall.EPERM }
 	moved, err := r.PublishTemporary(internal, "upload.part", "/book.epub", false)
 	if err != nil || !moved {

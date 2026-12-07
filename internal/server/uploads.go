@@ -12,6 +12,7 @@ import (
 	"strconv"
 	"strings"
 	"sync"
+	"syscall"
 	"time"
 
 	"github.com/xZenLabs/zen-fm/internal/auth"
@@ -481,6 +482,7 @@ func (s *Server) patchUpload(w http.ResponseWriter, r *http.Request) {
 	}
 	if r.ContentLength > 0 {
 		if err := s.uploads.ensureDisk(uint64(r.ContentLength)); err != nil {
+			s.logUploadFailure("check available staging space", err)
 			mapError(w, r, err)
 			return
 		}
@@ -499,11 +501,12 @@ func (s *Server) patchUpload(w http.ResponseWriter, r *http.Request) {
 	reader := &progressReader{writer: w, reader: io.LimitReader(r.Body, remaining+1), timeout: progressTimeout, context: r.Context(), touch: s.touch}
 	writer := &diskCheckedWriter{manager: s.uploads, writer: partial}
 	written, copyErr := io.CopyBuffer(writer, reader, make([]byte, 128*1024))
+	var syncErr error
 	if copyErr == nil {
-		copyErr = partial.Sync()
+		syncErr = partial.Sync()
 	}
 	closeErr := partial.Close()
-	if copyErr != nil || closeErr != nil || written > remaining {
+	if copyErr != nil || syncErr != nil || closeErr != nil || written > remaining {
 		if file, openErr := s.uploads.root.OpenFile(partialName(id), os.O_WRONLY|uploadOpenFlags(), 0); openErr == nil {
 			_ = file.Truncate(upload.Offset)
 			_ = file.Close()
@@ -511,6 +514,9 @@ func (s *Server) patchUpload(w http.ResponseWriter, r *http.Request) {
 		if written > remaining || errors.Is(copyErr, zenfiles.ErrTooLarge) {
 			problem(w, r, http.StatusRequestEntityTooLarge, "Too Large", "chunk exceeds upload or disk limit")
 		} else {
+			s.logUploadFailure("read or write upload chunk", copyErr)
+			s.logUploadFailure("sync upload chunk", syncErr)
+			s.logUploadFailure("close upload chunk", closeErr)
 			problem(w, r, http.StatusRequestTimeout, "Upload Interrupted", "chunk made no progress or was interrupted")
 		}
 		return
@@ -535,6 +541,23 @@ func (s *Server) patchUpload(w http.ResponseWriter, r *http.Request) {
 	}
 	w.Header().Set("Upload-Offset", strconv.FormatInt(newOffset, 10))
 	w.WriteHeader(http.StatusNoContent)
+}
+
+func (s *Server) logUploadFailure(operation string, err error) {
+	if s.cfg.Logger == nil || err == nil {
+		return
+	}
+	// Filesystem errors can contain private paths and upload IDs.
+	var errno syscall.Errno
+	if errors.As(err, &errno) {
+		s.cfg.Logger.Printf("resumable upload failed to %s: %v (errno=%d)", operation, errno, errno)
+		return
+	}
+	if errors.Is(err, os.ErrDeadlineExceeded) || errors.Is(err, context.DeadlineExceeded) {
+		s.cfg.Logger.Printf("resumable upload failed to %s: deadline exceeded", operation)
+		return
+	}
+	s.cfg.Logger.Printf("resumable upload failed to %s: error type %T", operation, err)
 }
 
 func (s *Server) truncateUploadPartial(id string, offset int64) {
@@ -582,10 +605,12 @@ func (s *Server) finalizeUpload(ctx context.Context, upload state.Upload) error 
 			return err
 		}
 		moved, err := s.cfg.Files.PublishTemporary(s.uploads.root, partialName(upload.ID), upload.Path, upload.Overwrite)
+		s.logUploadFailure("publish completed staging file", err)
 		if err != nil || moved {
 			return err
 		}
 		if err := ensureFilesystemSpace(s.cfg.Files, uint64(upload.Length)); err != nil {
+			s.logUploadFailure("check destination space for completed upload", err)
 			return err
 		}
 		partial, err = s.uploads.root.OpenFile(partialName(upload.ID), os.O_RDONLY|uploadOpenFlags(), 0)
@@ -600,6 +625,7 @@ func (s *Server) finalizeUpload(ctx context.Context, upload state.Upload) error 
 	}
 	reader := &progressReader{reader: source, context: ctx, touch: s.touch}
 	_, err = s.cfg.Files.WriteContext(ctx, upload.Path, reader, upload.Overwrite)
+	s.logUploadFailure("write completed upload in destination directory", err)
 	return err
 }
 
