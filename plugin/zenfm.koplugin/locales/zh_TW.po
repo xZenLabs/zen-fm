@@ -36,6 +36,9 @@ msgstr "大約還需 {{eta}}"
 msgid "Accept"
 msgstr "接受"
 
+msgid "Actions"
+msgstr "操作"
+
 msgid "Add to favorites"
 msgstr "加入收藏"
 
@@ -71,6 +74,9 @@ msgstr "確定要將 <filename>{{name}}</filename> 移動到 <path>{{destination
 
 msgid "Beta updates"
 msgstr "測試版更新"
+
+msgid "Breadcrumb"
+msgstr "路徑導覽"
 
 msgid "Calculating total size…"
 msgstr "正在計算總大小…"
@@ -224,6 +230,9 @@ msgstr "正在編輯 {{name}}"
 
 msgid "Enable HTTP"
 msgstr "啟用 HTTP"
+
+msgid "Enter the password to continue."
+msgstr "請輸入密碼以繼續。"
 
 msgid "Expires"
 msgstr "過期時間"
@@ -426,6 +435,9 @@ msgstr "此檔案無法預覽。"
 msgid "Previous match"
 msgstr "上一筆搜尋結果"
 
+msgid "Primary navigation"
+msgstr "主要導覽"
+
 msgid "Queued · {{name}}"
 msgstr "排隊中 · {{name}}"
 
@@ -543,6 +555,9 @@ msgstr "分享的檔案"
 msgid "Shared links"
 msgstr "分享連結"
 
+msgid "Shared path"
+msgstr "分享路徑"
+
 msgid "Shared with ZenFM"
 msgstr "透過 ZenFM 分享"
 
@@ -618,6 +633,9 @@ msgstr "接收方拒絕了 ZenFM 傳輸。"
 msgid "Theme"
 msgstr "主題"
 
+msgid "This cannot be undone."
+msgstr "這項操作無法復原。"
+
 msgid "This connection is using HTTP. Credentials and file contents may be visible on the network."
 msgstr "目前使用 HTTP 連線，登入憑證和檔案內容可能被同一網路上的其他人看到。"
 
@@ -692,6 +710,9 @@ msgstr "版本"
 
 msgid "View address/QR code"
 msgstr "查看網址／QR 碼"
+
+msgid "View"
+msgstr "檢視方式"
 
 msgid "Waiting for a ZenFM sender…"
 msgstr "正在等待對方透過 ZenFM 傳送檔案…"

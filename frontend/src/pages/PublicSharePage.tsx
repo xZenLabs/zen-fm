@@ -39,11 +39,11 @@ export function PublicSharePage() {
       <Box component="header" borderBottom={1} borderColor="divider"><Container maxWidth="lg" sx={{ py: 2 }}><ZenMark /></Container></Box>
       <Container component="main" maxWidth="md" sx={{ py: { xs: 4, sm: 7 } }}>
         {share.isPending ? <LoadingPane /> : share.error ? <ErrorPane error={share.error} /> : share.data.passwordRequired ? (
-          <Card variant="outlined" sx={{ maxWidth: 430, mx: 'auto' }}><CardContent><Stack component="form" gap={2.5} onSubmit={submit}><LockRounded color="primary" /><Box><Typography variant="h1">{t('shares.publicTitle')}</Typography><Typography color="text.secondary" mt={1}>Enter the password to continue.</Typography></Box><PasswordField autoFocus label={t('shares.password')} value={password} onChange={(event) => setPassword(event.target.value)} />{unlock.error && <Alert severity="error">{unlock.error.message}</Alert>}<Button type="submit" variant="contained" disabled={!password || unlock.isPending}>{t('shares.unlock')}</Button></Stack></CardContent></Card>
+          <Card variant="outlined" sx={{ maxWidth: 430, mx: 'auto' }}><CardContent><Stack component="form" gap={2.5} onSubmit={submit}><LockRounded color="primary" /><Box><Typography variant="h1">{t('shares.publicTitle')}</Typography><Typography color="text.secondary" mt={1}>{t('shares.passwordPrompt')}</Typography></Box><PasswordField autoFocus label={t('shares.password')} value={password} onChange={(event) => setPassword(event.target.value)} />{unlock.error && <Alert severity="error">{unlock.error.message}</Alert>}<Button type="submit" variant="contained" disabled={!password || unlock.isPending}>{t('shares.unlock')}</Button></Stack></CardContent></Card>
         ) : (
           <Stack gap={3}>
             <Box><Typography variant="h1">{share.data.name}</Typography><Typography color="text.secondary" mt={0.5}>{share.data.expiresAt ? `Available until ${formatDate(share.data.expiresAt)}` : t('shares.publicTitle')}</Typography></Box>
-            {share.data.entries && <Breadcrumbs aria-label="Shared path">
+            {share.data.entries && <Breadcrumbs aria-label={t('shares.sharedPath')}>
               <Link component={RouterLink} to={publicShareRoute(secret, '/')} underline="hover" color={breadcrumbs.length === 0 ? 'text.primary' : 'inherit'}>{t('shares.root')}</Link>
               {breadcrumbs.map((part, index) => {
                 const target = `/${breadcrumbs.slice(0, index + 1).join('/')}`
