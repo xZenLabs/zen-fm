@@ -211,7 +211,7 @@ msgid "Device name: "
 msgstr "裝置名稱："
 
 msgid "Discard"
-msgstr "放棄更改"
+msgstr "捨棄變更"
 
 msgid "Download"
 msgstr "下載"
@@ -346,7 +346,7 @@ msgid "Login reset. Use koreader123456789 and choose a new password."
 msgstr "登入已重設。請使用 koreader123456789 登入，再設定新密碼。"
 
 msgid "Looking for ZenFM devices…"
-msgstr "正在查詢 ZenFM 裝置…"
+msgstr "正在搜尋 ZenFM 裝置…"
 
 msgid "More favorites"
 msgstr "更多收藏"
@@ -361,10 +361,10 @@ msgid "Never"
 msgstr "永不過期"
 
 msgid "New file"
-msgstr "新建檔案"
+msgstr "新增檔案"
 
 msgid "New folder"
-msgstr "新建資料夾"
+msgstr "新增資料夾"
 
 msgid "New password"
 msgstr "新密碼"
@@ -379,10 +379,10 @@ msgid "No matches"
 msgstr "找不到符合的結果"
 
 msgid "No shared links"
-msgstr "暫無分享連結"
+msgstr "目前沒有分享連結"
 
 msgid "No ZenFM devices found"
-msgstr "未找到 ZenFM 裝置"
+msgstr "找不到 ZenFM 裝置"
 
 msgid "not configured"
 msgstr "尚未設定"
@@ -505,10 +505,10 @@ msgid "Save and close"
 msgstr "儲存並關閉"
 
 msgid "Save changes"
-msgstr "儲存更改"
+msgstr "儲存變更"
 
 msgid "Save changes before closing?"
-msgstr "關閉前儲存更改嗎？"
+msgstr "關閉前儲存變更嗎？"
 
 msgid "Save settings"
 msgstr "儲存設定"
@@ -640,7 +640,7 @@ msgid "This connection is using HTTP. Credentials and file contents may be visib
 msgstr "目前使用 HTTP 連線，登入憑證和檔案內容可能被同一網路上的其他人看到。"
 
 msgid "This file has unsaved changes."
-msgstr "該檔案有未儲存的更改。"
+msgstr "該檔案有未儲存的變更。"
 
 msgid "This file is too large or unsupported for safe editing."
 msgstr "該檔案過大或格式不受支援，無法安全編輯。"
@@ -673,7 +673,7 @@ msgid "Upload"
 msgstr "上傳"
 
 msgid "Upload a file or create one."
-msgstr "上傳檔案，或新建一個。"
+msgstr "上傳或新增檔案。"
 
 msgid "Upload files"
 msgstr "上傳檔案"
