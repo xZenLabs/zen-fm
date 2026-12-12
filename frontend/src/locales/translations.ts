@@ -76,7 +76,8 @@ export const fileBrowserTranslations = {
         "settings": "Настройки",
         "logout": "Изход",
         "useLightMode": "Преминете към светъл режим",
-        "useDarkMode": "Преминете към тъмен режим"
+        "useDarkMode": "Преминете към тъмен режим",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Вашите файлове, лесно достъпни.",
@@ -165,7 +166,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Да се ​​изтрият ли {{count}} елементи?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Сигурни ли сте, че искате да преместите <filename>{{name}}</filename> в <path>{{destination}}</path>?"
+        "confirmMove": "Сигурни ли сте, че искате да преместите <filename>{{name}}</filename> в <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Управление на споделянето",
@@ -187,7 +192,9 @@ export const fileBrowserTranslations = {
         "root": "Споделени файлове",
         "unlock": "Отключи",
         "download": "Свали",
-        "expired": "Тази връзка не е достъпна или е изтекла."
+        "expired": "Тази връзка не е достъпна или е изтекла.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Отмени",
@@ -196,7 +203,8 @@ export const fileBrowserTranslations = {
         "confirm": "Потвърди",
         "loading": "Зареждане ...",
         "copied": "Връзката е копирана!",
-        "error": "Възникна грешка"
+        "error": "Възникна грешка",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Тази връзка използва HTTP. Идентификационните данни и съдържанието на файла може да са видими в мрежата.",
@@ -310,7 +318,8 @@ export const fileBrowserTranslations = {
         "settings": "Nastavení",
         "logout": "Odhlásit se",
         "useLightMode": "Přepněte do světelného režimu",
-        "useDarkMode": "Přepněte do tmavého režimu"
+        "useDarkMode": "Přepněte do tmavého režimu",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Vaše soubory, snadno dostupné.",
@@ -399,7 +408,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Smazat {{count}} položek?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Opravdu chcete přesunout <filename>{{name}}</filename> do <path>{{destination}}</path>?"
+        "confirmMove": "Opravdu chcete přesunout <filename>{{name}}</filename> do <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Správa sdílení",
@@ -421,7 +434,9 @@ export const fileBrowserTranslations = {
         "root": "Sdílené soubory",
         "unlock": "Odemknout",
         "download": "Stáhnout",
-        "expired": "Tento odkaz je nedostupný nebo jeho platnost vypršela."
+        "expired": "Tento odkaz je nedostupný nebo jeho platnost vypršela.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Zrušit",
@@ -430,7 +445,8 @@ export const fileBrowserTranslations = {
         "confirm": "Potvrdit",
         "loading": "Načítání...",
         "copied": "Odkaz zkopírován!",
-        "error": "Něco se pokazilo"
+        "error": "Něco se pokazilo",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Toto připojení používá HTTP. Pověření a obsah souborů mohou být viditelné v síti.",
@@ -482,7 +498,8 @@ export const fileBrowserTranslations = {
         "settings": "Einstellungen",
         "logout": "Abmelden",
         "useLightMode": "Wechseln Sie in den Lichtmodus",
-        "useDarkMode": "Wechseln Sie in den Dunkelmodus"
+        "useDarkMode": "Wechseln Sie in den Dunkelmodus",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Ihre Dateien, leicht zugänglich.",
@@ -571,7 +588,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "{{count}} Elemente löschen?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Sind Sie sicher, dass Sie <filename>{{name}}</filename> nach <path>{{destination}}</path> verschieben möchten?"
+        "confirmMove": "Sind Sie sicher, dass Sie <filename>{{name}}</filename> nach <path>{{destination}}</path> verschieben möchten?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Freigabeverwaltung",
@@ -593,7 +614,9 @@ export const fileBrowserTranslations = {
         "root": "Geteilte Dateien",
         "unlock": "Entsperren",
         "download": "Herunterladen",
-        "expired": "Dieser Link ist nicht verfügbar oder abgelaufen."
+        "expired": "Dieser Link ist nicht verfügbar oder abgelaufen.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Abbrechen",
@@ -602,7 +625,8 @@ export const fileBrowserTranslations = {
         "confirm": "Bestätigen",
         "loading": "Wird geladen …",
         "copied": "Link kopiert!",
-        "error": "Etwas ist schiefgelaufen"
+        "error": "Etwas ist schiefgelaufen",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Diese Verbindung verwendet HTTP. Anmeldeinformationen und Dateiinhalte können im Netzwerk sichtbar sein.",
@@ -654,7 +678,8 @@ export const fileBrowserTranslations = {
         "settings": "Ρυθμίσεις",
         "logout": "Αποσύνδεση",
         "useLightMode": "Μετάβαση σε λειτουργία φωτός",
-        "useDarkMode": "Μετάβαση σε σκοτεινή λειτουργία"
+        "useDarkMode": "Μετάβαση σε σκοτεινή λειτουργία",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Τα αρχεία σας, εύκολα προσβάσιμα.",
@@ -743,7 +768,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Διαγραφή {{count}} στοιχείων;",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Είστε βέβαιοι ότι θέλετε να μετακινήσετε <filename>{{name}}</filename> σε <path>{{destination}}</path>;"
+        "confirmMove": "Είστε βέβαιοι ότι θέλετε να μετακινήσετε <filename>{{name}}</filename> σε <path>{{destination}}</path>;",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Διαχείριση κοινοποίησης",
@@ -765,7 +794,9 @@ export const fileBrowserTranslations = {
         "root": "Κοινόχρηστα αρχεία",
         "unlock": "Ξεκλειδώνω",
         "download": "Λήψη",
-        "expired": "Αυτός ο σύνδεσμος δεν είναι διαθέσιμος ή έχει λήξει."
+        "expired": "Αυτός ο σύνδεσμος δεν είναι διαθέσιμος ή έχει λήξει.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Ακύρωση",
@@ -774,7 +805,8 @@ export const fileBrowserTranslations = {
         "confirm": "Εντάξει",
         "loading": "Φορτώνει…",
         "copied": "Ο σύνδεσμος αντιγράφηκε!",
-        "error": "Προέκυψε κάποιο σφάλμα"
+        "error": "Προέκυψε κάποιο σφάλμα",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Αυτή η σύνδεση χρησιμοποιεί HTTP. Τα διαπιστευτήρια και τα περιεχόμενα του αρχείου ενδέχεται να είναι ορατά στο δίκτυο.",
@@ -832,7 +864,8 @@ export const fileBrowserTranslations = {
         "home": "Inicio",
         "logout": "Cerrar sesión",
         "useLightMode": "Cambiar al modo claro",
-        "useDarkMode": "Cambiar al modo oscuro"
+        "useDarkMode": "Cambiar al modo oscuro",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Tus archivos, fácilmente accesibles.",
@@ -925,7 +958,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "¿Eliminar {{count}} elementos?",
         "confirmDropCopySingle": "¿Seguro que quieres copiar <filename>{{name}}</filename> a <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "¿Seguro que quieres copiar los archivos a <path>{{destination}}</path>?",
-        "confirmMove": "¿Seguro que quieres mover <filename>{{name}}</filename> a <path>{{destination}}</path>?"
+        "confirmMove": "¿Seguro que quieres mover <filename>{{name}}</filename> a <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Enlaces compartidos",
@@ -947,7 +984,9 @@ export const fileBrowserTranslations = {
         "root": "Archivos compartidos",
         "unlock": "Desbloquear",
         "download": "Descargar",
-        "expired": "Este enlace no está disponible o ha caducado."
+        "expired": "Este enlace no está disponible o ha caducado.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Cancelar",
@@ -956,7 +995,8 @@ export const fileBrowserTranslations = {
         "confirm": "Confirmar",
         "loading": "Cargando…",
         "copied": "Copiado",
-        "error": "Algo ha fallado"
+        "error": "Algo ha fallado",
+        "retry": "Reintentar"
       },
       "warning": {
         "http": "Esta conexión utiliza HTTP. Las credenciales y el contenido de los archivos pueden ser visibles en la red.",
@@ -1076,7 +1116,8 @@ export const fileBrowserTranslations = {
         "settings": "Paramètres",
         "logout": "Se déconnecter",
         "useLightMode": "Passer en mode lumière",
-        "useDarkMode": "Passer en mode sombre"
+        "useDarkMode": "Passer en mode sombre",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Vos fichiers, facilement accessibles.",
@@ -1165,7 +1206,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Supprimer {{count}} éléments ?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Êtes-vous sûr de vouloir déplacer <filename>{{name}}</filename> vers <path>{{destination}}</path> ?"
+        "confirmMove": "Êtes-vous sûr de vouloir déplacer <filename>{{name}}</filename> vers <path>{{destination}}</path> ?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Gestion des partages",
@@ -1187,7 +1232,9 @@ export const fileBrowserTranslations = {
         "root": "Fichiers partagés",
         "unlock": "Ouvrir",
         "download": "Télécharger",
-        "expired": "Ce lien n'est pas disponible ou a expiré."
+        "expired": "Ce lien n'est pas disponible ou a expiré.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Annuler",
@@ -1196,7 +1243,8 @@ export const fileBrowserTranslations = {
         "confirm": "Confirmer",
         "loading": "Chargement...",
         "copied": "Lien copié !",
-        "error": "Quelque chose s'est mal passé"
+        "error": "Quelque chose s'est mal passé",
+        "retry": "Réessayer"
       },
       "warning": {
         "http": "Cette connexion utilise HTTP. Les informations d'identification et le contenu des fichiers peuvent être visibles sur le réseau.",
@@ -1486,7 +1534,8 @@ export const fileBrowserTranslations = {
         "settings": "Impostazioni",
         "logout": "Esci",
         "useLightMode": "Passa alla modalità luce",
-        "useDarkMode": "Passa alla modalità oscura"
+        "useDarkMode": "Passa alla modalità oscura",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "I tuoi file, facilmente accessibili.",
@@ -1575,7 +1624,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Eliminare {{count}} elementi?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Sei sicuro di voler spostare <filename>{{name}}</filename> in <path>{{destination}}</path>?"
+        "confirmMove": "Sei sicuro di voler spostare <filename>{{name}}</filename> in <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Gestione delle condivisioni",
@@ -1597,7 +1650,9 @@ export const fileBrowserTranslations = {
         "root": "File condivisi",
         "unlock": "Sbloccare",
         "download": "Scarica",
-        "expired": "Questo collegamento non è disponibile o è scaduto."
+        "expired": "Questo collegamento non è disponibile o è scaduto.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Annulla",
@@ -1606,7 +1661,8 @@ export const fileBrowserTranslations = {
         "confirm": "Confermare",
         "loading": "Caricamento...",
         "copied": "Link copiato!",
-        "error": "Qualcosa è andato per il verso storto"
+        "error": "Qualcosa è andato per il verso storto",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Questa connessione utilizza HTTP. Le credenziali e il contenuto dei file potrebbero essere visibili sulla rete.",
@@ -1658,7 +1714,8 @@ export const fileBrowserTranslations = {
         "settings": "設定",
         "logout": "ログアウト",
         "useLightMode": "ライトモードに切り替える",
-        "useDarkMode": "ダークモードに切り替える"
+        "useDarkMode": "ダークモードに切り替える",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "ファイルに簡単にアクセスできます。",
@@ -1747,7 +1804,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "{{count}} アイテムを削除しますか?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "<filename>{{name}}</filename> を <path>{{destination}}</path> に移動してもよろしいですか?"
+        "confirmMove": "<filename>{{name}}</filename> を <path>{{destination}}</path> に移動してもよろしいですか?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "共有の管理",
@@ -1769,7 +1830,9 @@ export const fileBrowserTranslations = {
         "root": "共有ファイル",
         "unlock": "ロックを解除する",
         "download": "ダウンロード",
-        "expired": "このリンクは利用できないか、有効期限が切れています。"
+        "expired": "このリンクは利用できないか、有効期限が切れています。",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "キャンセル",
@@ -1778,7 +1841,8 @@ export const fileBrowserTranslations = {
         "confirm": "確認する",
         "loading": "読み込み中…",
         "copied": "リンクをコピーしました！",
-        "error": "エラーが発生しました"
+        "error": "エラーが発生しました",
+        "retry": "Retry"
       },
       "warning": {
         "http": "この接続は HTTP を使用しています。資格情報とファイルの内容がネットワーク上で表示される可能性があります。",
@@ -1963,7 +2027,8 @@ export const fileBrowserTranslations = {
         "settings": "Instellingen",
         "logout": "Uitloggen",
         "useLightMode": "Schakel over naar de lichtmodus",
-        "useDarkMode": "Schakel over naar de donkere modus"
+        "useDarkMode": "Schakel over naar de donkere modus",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Uw bestanden, gemakkelijk toegankelijk.",
@@ -2052,7 +2117,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "{{count}} items verwijderen?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Weet u zeker dat u <filename>{{name}}</filename> wilt verplaatsen naar <path>{{destination}}</path>?"
+        "confirmMove": "Weet u zeker dat u <filename>{{name}}</filename> wilt verplaatsen naar <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Beheer van gedeelde mappen en bestanden",
@@ -2074,7 +2143,9 @@ export const fileBrowserTranslations = {
         "root": "Gedeelde bestanden",
         "unlock": "Ontgrendelen",
         "download": "Downloaden",
-        "expired": "Deze link is niet beschikbaar of is verlopen."
+        "expired": "Deze link is niet beschikbaar of is verlopen.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Annuleren",
@@ -2083,7 +2154,8 @@ export const fileBrowserTranslations = {
         "confirm": "Bevestigen",
         "loading": "Laden...",
         "copied": "Link gekopieerd!",
-        "error": "Er ging iets fout"
+        "error": "Er ging iets fout",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Deze verbinding maakt gebruik van HTTP. Referenties en bestandsinhoud kunnen zichtbaar zijn op het netwerk.",
@@ -2317,7 +2389,8 @@ export const fileBrowserTranslations = {
         "settings": "Configurações",
         "logout": "Sair",
         "useLightMode": "Mudar para o modo claro",
-        "useDarkMode": "Mudar para o modo escuro"
+        "useDarkMode": "Mudar para o modo escuro",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Seus arquivos, facilmente acessíveis.",
@@ -2406,7 +2479,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Excluir {{count}} itens?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Tem certeza de que deseja mover <filename>{{name}}</filename> para <path>{{destination}}</path>?"
+        "confirmMove": "Tem certeza de que deseja mover <filename>{{name}}</filename> para <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Gerenciamento do compartilhamento",
@@ -2428,7 +2505,9 @@ export const fileBrowserTranslations = {
         "root": "Arquivos compartilhados",
         "unlock": "Desbloquear",
         "download": "Baixar",
-        "expired": "Este link não está disponível ou expirou."
+        "expired": "Este link não está disponível ou expirou.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Cancelar",
@@ -2437,7 +2516,8 @@ export const fileBrowserTranslations = {
         "confirm": "Confirmar",
         "loading": "Carregando. Aguarde, por favor.",
         "copied": "Link copiado!",
-        "error": "Algo de errado ocorreu"
+        "error": "Algo de errado ocorreu",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Esta conexão está usando HTTP. As credenciais e o conteúdo dos arquivos podem estar visíveis na rede.",
@@ -2489,7 +2569,8 @@ export const fileBrowserTranslations = {
         "settings": "Definições",
         "logout": "Sair",
         "useLightMode": "Mudar para o modo claro",
-        "useDarkMode": "Mudar para o modo escuro"
+        "useDarkMode": "Mudar para o modo escuro",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Os seus ficheiros, facilmente acessíveis.",
@@ -2578,7 +2659,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Apagar {{count}} itens?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Tem a certeza que pretende mover <filename>{{name}}</filename> para <path>{{destination}}</path>?"
+        "confirmMove": "Tem a certeza que pretende mover <filename>{{name}}</filename> para <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Gestão de Partilhas",
@@ -2600,7 +2685,9 @@ export const fileBrowserTranslations = {
         "root": "Arquivos partilhados",
         "unlock": "Desbloquear",
         "download": "Descarregar",
-        "expired": "Este link não está disponível ou expirou."
+        "expired": "Este link não está disponível ou expirou.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Cancelar",
@@ -2609,7 +2696,8 @@ export const fileBrowserTranslations = {
         "confirm": "Confirmar",
         "loading": "A carregar...",
         "copied": "Link copiado!",
-        "error": "Algo correu mal."
+        "error": "Algo correu mal.",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Esta ligação está a usar HTTP. As credenciais e o conteúdo dos ficheiros podem estar visíveis na rede.",
@@ -2661,7 +2749,8 @@ export const fileBrowserTranslations = {
         "settings": "Setări",
         "logout": "Sign out",
         "useLightMode": "Comutați în modul de lumină",
-        "useDarkMode": "Comutați la modul întunecat"
+        "useDarkMode": "Comutați la modul întunecat",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Fișierele dvs., ușor accesibile.",
@@ -2750,7 +2839,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Ștergeți {{count}} articole?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Sigur doriți să mutați <filename>{{name}}</filename> în <path>{{destination}}</path>?"
+        "confirmMove": "Sigur doriți să mutați <filename>{{name}}</filename> în <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Linkuri partajate",
@@ -2772,7 +2865,9 @@ export const fileBrowserTranslations = {
         "root": "Fișiere partajate",
         "unlock": "Deblocați",
         "download": "Descarcă",
-        "expired": "Acest link este indisponibil sau a expirat."
+        "expired": "Acest link este indisponibil sau a expirat.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Anulează",
@@ -2781,7 +2876,8 @@ export const fileBrowserTranslations = {
         "confirm": "Confirma",
         "loading": "Se încarcă...",
         "copied": "Legătură copiată!",
-        "error": "Ceva n-a funcționat cum trebuie"
+        "error": "Ceva n-a funcționat cum trebuie",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Această conexiune folosește HTTP. Acreditările și conținutul fișierului pot fi vizibile în rețea.",
@@ -2833,7 +2929,8 @@ export const fileBrowserTranslations = {
         "settings": "Настройки",
         "logout": "Выйти",
         "useLightMode": "Переключиться в светлый режим",
-        "useDarkMode": "Переключиться в темный режим"
+        "useDarkMode": "Переключиться в темный режим",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Ваши файлы легко доступны.",
@@ -2922,7 +3019,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Удалить выбранные элементы ({{count}})?",
         "confirmDropCopySingle": "Вы уверены, что хотите скопировать <filename>{{name}}</filename> в <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Вы уверены, что хотите скопировать файлы в <path>{{destination}}</path>?",
-        "confirmMove": "Вы уверены, что хотите переместить <filename>{{name}}</filename> в <path>{{destination}}</path>?"
+        "confirmMove": "Вы уверены, что хотите переместить <filename>{{name}}</filename> в <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Общие ссылки",
@@ -2944,7 +3045,9 @@ export const fileBrowserTranslations = {
         "root": "Общие файлы",
         "unlock": "Разблокировать",
         "download": "Скачать",
-        "expired": "Эта ссылка недоступна или срок ее действия истек."
+        "expired": "Эта ссылка недоступна или срок ее действия истек.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Отмена",
@@ -2953,7 +3056,8 @@ export const fileBrowserTranslations = {
         "confirm": "Подтвердить",
         "loading": "Загрузка…",
         "copied": "Скопировано",
-        "error": "Ошибка"
+        "error": "Ошибка",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Это соединение использует HTTP. Учетные данные и содержимое файлов могут быть видны в сети.",
@@ -3188,7 +3292,8 @@ export const fileBrowserTranslations = {
         "settings": "Налаштування",
         "logout": "Вийти",
         "useLightMode": "Перейти у світлий режим",
-        "useDarkMode": "Перейти в темний режим"
+        "useDarkMode": "Перейти в темний режим",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Легко доступні ваші файли.",
@@ -3277,7 +3382,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Видалити вибрані елементи ({{count}})?",
         "confirmDropCopySingle": "Ви впевнені, що хочете скопіювати <filename>{{name}}</filename> до <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Ви впевнені, що хочете скопіювати файли до <path>{{destination}}</path>?",
-        "confirmMove": "Ви впевнені, що бажаєте перемістити <filename>{{name}}</filename> до <path>{{destination}}</path>?"
+        "confirmMove": "Ви впевнені, що бажаєте перемістити <filename>{{name}}</filename> до <path>{{destination}}</path>?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Спільні посилання",
@@ -3299,7 +3408,9 @@ export const fileBrowserTranslations = {
         "root": "Спільні файли",
         "unlock": "Розблокувати",
         "download": "Завантажити",
-        "expired": "Це посилання недоступне або термін його дії закінчився."
+        "expired": "Це посилання недоступне або термін його дії закінчився.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Скасувати",
@@ -3308,7 +3419,8 @@ export const fileBrowserTranslations = {
         "confirm": "Підтвердити",
         "loading": "Завантаження…",
         "copied": "Скопійовано",
-        "error": "Помилка"
+        "error": "Помилка",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Це з'єднання використовує HTTP. Облікові дані та вміст файлів можуть бути видимими в мережі.",
@@ -3360,7 +3472,8 @@ export const fileBrowserTranslations = {
         "settings": "Cài đặt",
         "logout": "Đăng xuất",
         "useLightMode": "Chuyển sang chế độ ánh sáng",
-        "useDarkMode": "Chuyển sang chế độ tối"
+        "useDarkMode": "Chuyển sang chế độ tối",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "Các tập tin của bạn, có thể truy cập dễ dàng.",
@@ -3449,7 +3562,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "Xóa {{count}} mục?",
         "confirmDropCopySingle": "Are you sure you want to copy <filename>{{name}}</filename> to <path>{{destination}}</path>?",
         "confirmDropCopyMultiple": "Are you sure you want to copy the files to <path>{{destination}}</path>?",
-        "confirmMove": "Bạn có chắc chắn muốn di chuyển <filename>{{name}}</filename> sang <path>{{destination}}</path> không?"
+        "confirmMove": "Bạn có chắc chắn muốn di chuyển <filename>{{name}}</filename> sang <path>{{destination}}</path> không?",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "Quản lý chia sẻ",
@@ -3471,7 +3588,9 @@ export const fileBrowserTranslations = {
         "root": "Tệp được chia sẻ",
         "unlock": "Mở khóa",
         "download": "Tải xuống",
-        "expired": "Liên kết này không có sẵn hoặc đã hết hạn."
+        "expired": "Liên kết này không có sẵn hoặc đã hết hạn.",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "Hủy",
@@ -3480,7 +3599,8 @@ export const fileBrowserTranslations = {
         "confirm": "Xác nhận",
         "loading": "Đang tải...",
         "copied": "Liên kết đã được sao chép!",
-        "error": "Đã xảy ra lỗi"
+        "error": "Đã xảy ra lỗi",
+        "retry": "Retry"
       },
       "warning": {
         "http": "Kết nối này đang sử dụng HTTP. Thông tin xác thực và nội dung tệp có thể hiển thị trên mạng.",
@@ -3538,7 +3658,8 @@ export const fileBrowserTranslations = {
         "home": "主页",
         "logout": "退出登录",
         "useLightMode": "切换到浅色模式",
-        "useDarkMode": "切换到深色模式"
+        "useDarkMode": "切换到深色模式",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "你的文件，随手可得。",
@@ -3631,7 +3752,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "确定删除 {{count}} 项？",
         "confirmDropCopySingle": "确定要将 <filename>{{name}}</filename> 复制到 <path>{{destination}}</path> 吗？",
         "confirmDropCopyMultiple": "确定要将这些文件复制到 <path>{{destination}}</path> 吗？",
-        "confirmMove": "确定要将 <filename>{{name}}</filename> 移动到 <path>{{destination}}</path> 吗？"
+        "confirmMove": "确定要将 <filename>{{name}}</filename> 移动到 <path>{{destination}}</path> 吗？",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "共享链接",
@@ -3653,7 +3778,9 @@ export const fileBrowserTranslations = {
         "root": "共享的文件",
         "unlock": "解锁",
         "download": "下载",
-        "expired": "此链接不可用或已过期。"
+        "expired": "此链接不可用或已过期。",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "取消",
@@ -3662,7 +3789,8 @@ export const fileBrowserTranslations = {
         "confirm": "确定",
         "loading": "加载中…",
         "copied": "已复制",
-        "error": "出错了"
+        "error": "出错了",
+        "retry": "重试"
       },
       "warning": {
         "http": "当前连接使用 HTTP，账号信息和文件内容可能被网络中的其他人看到。",
@@ -3718,15 +3846,16 @@ export const fileBrowserTranslations = {
         "files": "檔案",
         "shares": "分享",
         "settings": "設定",
-        "favorites": "收藏夾",
+        "favorites": "收藏",
         "moreFavorites": "更多收藏",
         "editFavoriteLabel": "編輯標籤",
         "favoriteLabel": "標籤",
         "favoriteLabelHint": "留空則使用檔案或資料夾名。",
-        "home": "主頁",
-        "logout": "退出登入",
+        "home": "ZenFM 主資料夾",
+        "logout": "登出",
         "useLightMode": "切換到淺色模式",
-        "useDarkMode": "切換到深色模式"
+        "useDarkMode": "切換到深色模式",
+        "primary": "主要導覽"
       },
       "auth": {
         "welcome": "你的檔案，隨手可得。",
@@ -3735,7 +3864,7 @@ export const fileBrowserTranslations = {
         "signingIn": "正在登入…",
         "passwordFailed": "密碼不正確。",
         "newPasswordTitle": "新密碼",
-        "setupBody": "請先修改臨時密碼，再訪問你的檔案。",
+        "setupBody": "請先變更暫時密碼，再存取你的檔案。",
         "currentPassword": "臨時密碼",
         "newPassword": "新密碼",
         "confirmPassword": "確認新密碼",
@@ -3749,10 +3878,10 @@ export const fileBrowserTranslations = {
         "upload": "上傳",
         "uploadFiles": "上傳檔案",
         "uploadFolder": "上傳資料夾",
-        "newFile": "新建檔案",
-        "newFolder": "新建資料夾",
+        "newFile": "新增檔案",
+        "newFolder": "新增資料夾",
         "empty": "這裡還沒有內容",
-        "emptyHint": "上傳檔案，或新建一個。",
+        "emptyHint": "上傳或新增檔案。",
         "name": "名稱",
         "fileName": "檔名",
         "size": "大小",
@@ -3763,14 +3892,14 @@ export const fileBrowserTranslations = {
         "refresh": "重新整理",
         "preview": "開啟",
         "edit": "編輯",
-        "find": "在檔案中查詢",
-        "findNext": "下一個匹配",
-        "findPrevious": "上一個匹配",
-        "clearFind": "清除查詢內容",
+        "find": "在檔案中搜尋",
+        "findNext": "下一筆搜尋結果",
+        "findPrevious": "上一筆搜尋結果",
+        "clearFind": "清除搜尋文字",
         "closeFile": "關閉檔案",
         "scrollToBottom": "捲動到底部",
         "findMatchCount": "{{current}} / {{total}}",
-        "noFindMatches": "沒有匹配結果",
+        "noFindMatches": "找不到符合的結果",
         "rename": "重新命名",
         "move": "移動到",
         "copy": "複製",
@@ -3780,19 +3909,19 @@ export const fileBrowserTranslations = {
         "share": "分享",
         "addFavorite": "加入收藏",
         "removeFavorite": "從收藏中移除",
-        "checksum": "校驗和",
+        "checksum": "計算雜湊值",
         "folderName": "資料夾名稱",
         "destination": "目標路徑",
         "destinationFolder": "目標資料夾",
-        "save": "儲存更改",
+        "save": "儲存變更",
         "editor": "文字編輯器",
         "editing": "正在編輯 {{name}}",
         "editorUnavailable": "該檔案過大或格式不受支援，無法安全編輯。",
         "noPreview": "此檔案無法預覽。",
-        "unsavedTitle": "關閉前儲存更改嗎？",
-        "unsavedBody": "該檔案有未儲存的更改。",
+        "unsavedTitle": "關閉前儲存變更嗎？",
+        "unsavedBody": "該檔案有未儲存的變更。",
         "keepEditing": "繼續編輯",
-        "discardChanges": "放棄更改",
+        "discardChanges": "捨棄變更",
         "saveAndClose": "儲存並關閉",
         "uploading": "正在上傳 {{name}} — {{progress}}%",
         "uploadingBatch": "正在上傳 · 已完成 {{completed}} / {{count}} 個檔案 · {{name}}",
@@ -3819,12 +3948,16 @@ export const fileBrowserTranslations = {
         "deleteItems": "確定刪除 {{count}} 項？",
         "confirmDropCopySingle": "確定要將 <filename>{{name}}</filename> 複製到 <path>{{destination}}</path> 嗎？",
         "confirmDropCopyMultiple": "確定要將這些檔案複製到 <path>{{destination}}</path> 嗎？",
-        "confirmMove": "確定要將 <filename>{{name}}</filename> 移動到 <path>{{destination}}</path> 嗎？"
+        "confirmMove": "確定要將 <filename>{{name}}</filename> 移動到 <path>{{destination}}</path> 嗎？",
+        "breadcrumb": "路徑導覽",
+        "viewOptions": "檢視方式",
+        "actions": "操作",
+        "deleteWarning": "這項操作無法復原。"
       },
       "shares": {
         "title": "分享連結",
-        "intro": "建立臨時連結，無需暴露你的所有者會話。",
-        "empty": "暫無分享連結",
+        "intro": "建立臨時連結，無須公開擁有者的登入工作階段。",
+        "empty": "目前沒有分享連結",
         "create": "建立分享連結",
         "path": "檔案或資料夾路徑",
         "name": "標籤",
@@ -3832,7 +3965,7 @@ export const fileBrowserTranslations = {
         "expiry": "有效期",
         "oneHour": "1 小時",
         "oneDay": "1 天",
-        "oneWeek": "1 周",
+        "oneWeek": "1 週",
         "never": "永不過期",
         "copy": "複製連結",
         "revoke": "撤銷",
@@ -3841,7 +3974,9 @@ export const fileBrowserTranslations = {
         "root": "分享的檔案",
         "unlock": "解鎖",
         "download": "下載",
-        "expired": "此連結不可用或已過期。"
+        "expired": "此連結不可用或已過期。",
+        "sharedPath": "分享路徑",
+        "passwordPrompt": "請輸入密碼以繼續。"
       },
       "common": {
         "cancel": "取消",
@@ -3850,39 +3985,40 @@ export const fileBrowserTranslations = {
         "confirm": "確定",
         "loading": "載入中…",
         "copied": "已複製",
-        "error": "出錯了"
+        "error": "出錯了",
+        "retry": "重試"
       },
       "warning": {
-        "http": "當前連線使用 HTTP，賬號資訊和檔案內容可能被網路中的其他人看到。",
-        "advanced": "高階根模式已啟用。系統檔案、裝置路徑和 ZenFM 金鑰均可見，且可能被修改或刪除。"
+        "http": "目前使用 HTTP 連線，登入憑證和檔案內容可能被同一網路上的其他人看到。",
+        "advanced": "高階根目錄模式已啟用。系統檔案、裝置路徑及 ZenFM 的機密資料可以被查看，也可能被修改或刪除。"
       },
       "settings": {
         "title": "設定",
         "general": "一般",
         "version": "版本",
-        "root": "主頁",
+        "root": "ZenFM 主資料夾",
         "theme": "主題",
         "language": "語言",
         "system": "跟隨系統",
         "light": "淺色",
         "dark": "深色",
         "showHidden": "顯示隱藏檔案",
-        "autoOverwriteUploads": "上傳時直接覆寫檔案，無需確認",
-        "startupDirectory": "啟動目錄",
+        "autoOverwriteUploads": "上傳時直接覆寫檔案，不需確認",
+        "startupDirectory": "登入後開啟的資料夾",
         "startupDirectoryHint": "登入後開啟的資料夾。",
-        "chooseStartupDirectory": "選擇啟動目錄",
+        "chooseStartupDirectory": "選擇登入後開啟的資料夾",
         "currentFolder": "目前的資料夾",
         "selectStartupDirectory": "選取此資料夾",
-        "timeout": "客戶端超時",
-        "timeoutHint": "普通伺服器請求等待超過此秒數後即放棄。",
+        "timeout": "用戶端逾時",
+        "timeoutHint": "一般伺服器請求超過此秒數仍未收到回應時，便停止等待。",
         "save": "儲存設定",
         "saved": "設定已儲存",
         "password": "修改密碼",
-        "currentPassword": "當前密碼",
+        "currentPassword": "目前密碼",
         "newPassword": "新密碼",
         "minimumPasswordHint": "至少使用 7 個字元。",
         "changePassword": "修改密碼",
-        "passwordChanged": "密碼已修改，所有會話和 API 權杖均已撤銷。",
+        "passwordChanged": "密碼已變更，所有登入工作階段和 API 權杖都已失效。",
         "tokens": "個人 API 權杖",
         "tokenHint": "權杖僅顯示一次，瀏覽器不會儲存。",
         "tokenName": "權杖名稱",
@@ -3914,7 +4050,8 @@ export const fileBrowserTranslations = {
         "home": "主頁",
         "logout": "退出登入",
         "useLightMode": "切換到淺色模式",
-        "useDarkMode": "切換到深色模式"
+        "useDarkMode": "切換到深色模式",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "你的檔案，隨手可得。",
@@ -4007,7 +4144,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "確定刪除 {{count}} 項？",
         "confirmDropCopySingle": "確定要將 <filename>{{name}}</filename> 複製到 <path>{{destination}}</path> 嗎？",
         "confirmDropCopyMultiple": "確定要將這些檔案複製到 <path>{{destination}}</path> 嗎？",
-        "confirmMove": "確定要將 <filename>{{name}}</filename> 移動到 <path>{{destination}}</path> 嗎？"
+        "confirmMove": "確定要將 <filename>{{name}}</filename> 移動到 <path>{{destination}}</path> 嗎？",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "分享連結",
@@ -4029,7 +4170,9 @@ export const fileBrowserTranslations = {
         "root": "分享的檔案",
         "unlock": "解鎖",
         "download": "下載",
-        "expired": "此連結不可用或已過期。"
+        "expired": "此連結不可用或已過期。",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "取消",
@@ -4038,7 +4181,8 @@ export const fileBrowserTranslations = {
         "confirm": "確定",
         "loading": "載入中…",
         "copied": "已複製",
-        "error": "出錯了"
+        "error": "出錯了",
+        "retry": "重試"
       },
       "warning": {
         "http": "當前連線使用 HTTP，賬號資訊和檔案內容可能被網絡中的其他人看到。",
@@ -4102,7 +4246,8 @@ export const fileBrowserTranslations = {
         "home": "主頁",
         "logout": "退出登入",
         "useLightMode": "切換到淺色模式",
-        "useDarkMode": "切換到深色模式"
+        "useDarkMode": "切換到深色模式",
+        "primary": "Primary navigation"
       },
       "auth": {
         "welcome": "你的檔案，隨手可得。",
@@ -4195,7 +4340,11 @@ export const fileBrowserTranslations = {
         "deleteItems": "確定刪除 {{count}} 項？",
         "confirmDropCopySingle": "確定要將 <filename>{{name}}</filename> 複製到 <path>{{destination}}</path> 嗎？",
         "confirmDropCopyMultiple": "確定要將這些檔案複製到 <path>{{destination}}</path> 嗎？",
-        "confirmMove": "確定要將 <filename>{{name}}</filename> 移動到 <path>{{destination}}</path> 嗎？"
+        "confirmMove": "確定要將 <filename>{{name}}</filename> 移動到 <path>{{destination}}</path> 嗎？",
+        "breadcrumb": "Breadcrumb",
+        "viewOptions": "View",
+        "actions": "Actions",
+        "deleteWarning": "This cannot be undone."
       },
       "shares": {
         "title": "分享連結",
@@ -4217,7 +4366,9 @@ export const fileBrowserTranslations = {
         "root": "分享的檔案",
         "unlock": "解鎖",
         "download": "下載",
-        "expired": "此連結不可用或已過期。"
+        "expired": "此連結不可用或已過期。",
+        "sharedPath": "Shared path",
+        "passwordPrompt": "Enter the password to continue."
       },
       "common": {
         "cancel": "取消",
@@ -4226,7 +4377,8 @@ export const fileBrowserTranslations = {
         "confirm": "確定",
         "loading": "載入中…",
         "copied": "已複製",
-        "error": "出錯了"
+        "error": "出錯了",
+        "retry": "重試"
       },
       "warning": {
         "http": "當前連線使用 HTTP，賬號資訊和檔案內容可能被網絡中的其他人看到。",

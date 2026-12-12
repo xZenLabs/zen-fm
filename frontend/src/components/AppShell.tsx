@@ -82,7 +82,7 @@ export function AppShell() {
         <Outlet />
       </Container>
       {mobile && (
-        <Box component="nav" className="bottom-nav" aria-label="Primary navigation">
+        <Box component="nav" className="bottom-nav" aria-label={t('nav.primary')}>
           {nav.map((item) => (
             <Button key={item.to} component={NavLink} to={item.to} color="inherit" className="bottom-nav-button">
               {item.icon}<span>{t(item.label)}</span>

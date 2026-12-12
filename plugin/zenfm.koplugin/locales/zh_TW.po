@@ -19,7 +19,7 @@ msgid "1 hour"
 msgstr "1 小時"
 
 msgid "1 week"
-msgstr "1 周"
+msgstr "1 週"
 
 msgid "1 year"
 msgstr "1 年"
@@ -36,6 +36,9 @@ msgstr "大約還需 {{eta}}"
 msgid "Accept"
 msgstr "接受"
 
+msgid "Actions"
+msgstr "操作"
+
 msgid "Add to favorites"
 msgstr "加入收藏"
 
@@ -43,19 +46,19 @@ msgid "Advanced"
 msgstr "高階"
 
 msgid "Advanced root mode is active. System files, device paths, and ZenFM secrets are visible and may be changed or deleted."
-msgstr "高階根模式已啟用。系統檔案、裝置路徑和 ZenFM 金鑰均可見，且可能被修改或刪除。"
+msgstr "高階根目錄模式已啟用。系統檔案、裝置路徑及 ZenFM 的機密資料可以被查看，也可能被修改或刪除。"
 
 msgid "Advanced root mode serves /. It exposes /proc, /sys, /dev, ZenFM's database, certificates, logs, and every file the process can access. Editing or deleting them can damage the device or lock you out."
-msgstr "高階根模式將以 / 作為服務根目錄，會暴露 /proc、/sys、/dev、ZenFM 的資料庫、證書、日誌，以及該程序能訪問的所有檔案。修改或刪除這些內容可能損壞裝置，或導致你無法訪問。"
+msgstr "高階根目錄模式會將 / 設為 ZenFM 的根目錄，開放存取 /proc、/sys、/dev、ZenFM 的資料庫、憑證、日誌，以及 ZenFM 程序有權存取的所有檔案。修改或刪除這些內容可能損壞裝置，或讓你無法再存取 ZenFM。"
 
 msgid "Advanced root: expose /"
-msgstr "高階根模式：暴露 /"
+msgstr "高階根目錄模式：開放存取 /"
 
 msgid "Android companion APK: opening updater…"
 msgstr "Android 配套 APK：正在開啟更新程式…"
 
 msgid "Android companion did not report a fresh %s result within 30 seconds."
-msgstr "Android 配套應用在 30 秒內未返回新的 %s 結果。"
+msgstr "Android 輔助應用程式未在 30 秒內回報新的 %s 結果。"
 
 msgid "Another ZenFM Android request is still pending."
 msgstr "另一個 ZenFM Android 請求仍在處理中。"
@@ -71,6 +74,9 @@ msgstr "確定要將 <filename>{{name}}</filename> 移動到 <path>{{destination
 
 msgid "Beta updates"
 msgstr "測試版更新"
+
+msgid "Breadcrumb"
+msgstr "路徑導覽"
 
 msgid "Calculating total size…"
 msgstr "正在計算總大小…"
@@ -88,25 +94,25 @@ msgid "Checking for a ZenFM update…"
 msgstr "正在檢查 ZenFM 更新…"
 
 msgid "Checksum"
-msgstr "校驗和"
+msgstr "計算雜湊值"
 
 msgid "Choose a folder within ZenFM Home."
-msgstr "請在 ZenFM 主頁範圍內選擇一個資料夾。"
+msgstr "請選擇 ZenFM 主資料夾內的資料夾。"
 
 msgid "Choose receive folder"
 msgstr "選擇接收資料夾"
 
 msgid "Choose startup directory"
-msgstr "選擇啟動目錄"
+msgstr "選擇登入後開啟的資料夾"
 
 msgid "Clear find"
-msgstr "清除查詢內容"
+msgstr "清除搜尋文字"
 
 msgid "Clear search"
 msgstr "清除搜尋"
 
 msgid "Client timeout"
-msgstr "客戶端超時"
+msgstr "用戶端逾時"
 
 msgid "Close"
 msgstr "關閉"
@@ -115,7 +121,7 @@ msgid "Close file"
 msgstr "關閉檔案"
 
 msgid "Configure ZenFM Home first."
-msgstr "請先配置 ZenFM 主頁。"
+msgstr "請先設定 ZenFM 主資料夾。"
 
 msgid "Confirm"
 msgstr "確定"
@@ -148,7 +154,7 @@ msgid "Could not create the ZenFM Received folder."
 msgstr "無法建立 ZenFM Received 資料夾。"
 
 msgid "Could not read the Android companion result"
-msgstr "無法讀取 Android 配套應用的返回結果"
+msgstr "無法讀取 Android 輔助應用程式回報的結果"
 
 msgid "Create"
 msgstr "建立"
@@ -157,7 +163,7 @@ msgid "Create share"
 msgstr "建立分享連結"
 
 msgid "Create temporary links without exposing your owner session."
-msgstr "建立臨時連結，無需暴露你的所有者會話。"
+msgstr "建立臨時連結，無須公開擁有者的登入工作階段。"
 
 msgid "Create token"
 msgstr "建立權杖"
@@ -166,10 +172,10 @@ msgid "Current folder"
 msgstr "目前的資料夾"
 
 msgid "Current password"
-msgstr "當前密碼"
+msgstr "目前密碼"
 
 msgid "Custom root (blank uses device default)"
-msgstr "自定義根目錄（留空則使用裝置預設值）"
+msgstr "自訂根目錄（留空則使用裝置預設值）"
 
 msgid "Dark"
 msgstr "深色"
@@ -205,7 +211,7 @@ msgid "Device name: "
 msgstr "裝置名稱："
 
 msgid "Discard"
-msgstr "放棄更改"
+msgstr "捨棄變更"
 
 msgid "Download"
 msgstr "下載"
@@ -225,6 +231,9 @@ msgstr "正在編輯 {{name}}"
 msgid "Enable HTTP"
 msgstr "啟用 HTTP"
 
+msgid "Enter the password to continue."
+msgstr "請輸入密碼以繼續。"
+
 msgid "Expires"
 msgstr "過期時間"
 
@@ -232,10 +241,10 @@ msgid "Expires after"
 msgstr "有效期"
 
 msgid "Expose entire filesystem"
-msgstr "暴露整個檔案系統"
+msgstr "開放存取根目錄"
 
 msgid "Favorites"
-msgstr "收藏夾"
+msgstr "收藏"
 
 msgid "File already exists"
 msgstr "檔案已存在"
@@ -250,7 +259,7 @@ msgid "Files"
 msgstr "檔案"
 
 msgid "Find in file"
-msgstr "在檔案中查詢"
+msgstr "在檔案中搜尋"
 
 msgid "Finish setup"
 msgstr "完成設定"
@@ -271,19 +280,19 @@ msgid "Hide password"
 msgstr "隱藏密碼"
 
 msgid "Home"
-msgstr "主頁"
+msgstr "ZenFM 主資料夾"
 
 msgid "Home: "
-msgstr "主頁："
+msgstr "ZenFM 主資料夾："
 
 msgid "HTTP sends passwords, session cookies, and file contents without encryption. Enable it anyway?"
-msgstr "HTTP 會以未加密的方式傳輸密碼、會話 Cookie 和檔案內容。仍要啟用嗎？"
+msgstr "HTTP 會以未加密的方式傳輸密碼、工作階段 Cookie 和檔案內容。仍要啟用嗎？"
 
 msgid "Inactivity timeout (minutes)"
-msgstr "空閒超時（分鐘）"
+msgstr "閒置逾時（分鐘）"
 
 msgid "Inactivity timeout: %d min"
-msgstr "空閒超時：%d 分鐘"
+msgstr "閒置逾時：%d 分鐘"
 
 msgid "Incoming ZenFM transfer ended."
 msgstr "傳入的 ZenFM 傳輸已結束。"
@@ -334,10 +343,10 @@ msgid "Loading…"
 msgstr "載入中…"
 
 msgid "Login reset. Use koreader123456789 and choose a new password."
-msgstr "登入已重置。請使用 koreader123456789 登入並設定新密碼。"
+msgstr "登入已重設。請使用 koreader123456789 登入，再設定新密碼。"
 
 msgid "Looking for ZenFM devices…"
-msgstr "正在查詢 ZenFM 裝置…"
+msgstr "正在搜尋 ZenFM 裝置…"
 
 msgid "More favorites"
 msgstr "更多收藏"
@@ -352,10 +361,10 @@ msgid "Never"
 msgstr "永不過期"
 
 msgid "New file"
-msgstr "新建檔案"
+msgstr "新增檔案"
 
 msgid "New folder"
-msgstr "新建資料夾"
+msgstr "新增資料夾"
 
 msgid "New password"
 msgstr "新密碼"
@@ -364,19 +373,19 @@ msgid "New Password"
 msgstr "新密碼"
 
 msgid "Next match"
-msgstr "下一個匹配"
+msgstr "下一筆搜尋結果"
 
 msgid "No matches"
-msgstr "沒有匹配結果"
+msgstr "找不到符合的結果"
 
 msgid "No shared links"
-msgstr "暫無分享連結"
+msgstr "目前沒有分享連結"
 
 msgid "No ZenFM devices found"
-msgstr "未找到 ZenFM 裝置"
+msgstr "找不到 ZenFM 裝置"
 
 msgid "not configured"
-msgstr "未配置"
+msgstr "尚未設定"
 
 msgid "Nothing here yet"
 msgstr "這裡還沒有內容"
@@ -391,13 +400,13 @@ msgid "Overwrite"
 msgstr "覆寫"
 
 msgid "Overwrite files without confirmation when uploading"
-msgstr "上傳時直接覆寫檔案，無需確認"
+msgstr "上傳時直接覆寫檔案，不需確認"
 
 msgid "Password"
 msgstr "密碼"
 
 msgid "Password changed; sessions and API tokens were revoked."
-msgstr "密碼已修改，所有會話和 API 權杖均已撤銷。"
+msgstr "密碼已變更，所有登入工作階段和 API 權杖都已失效。"
 
 msgid "Password protected"
 msgstr "密碼保護"
@@ -424,7 +433,10 @@ msgid "Preview is unavailable for this file."
 msgstr "此檔案無法預覽。"
 
 msgid "Previous match"
-msgstr "上一個匹配"
+msgstr "上一筆搜尋結果"
+
+msgid "Primary navigation"
+msgstr "主要導覽"
 
 msgid "Queued · {{name}}"
 msgstr "排隊中 · {{name}}"
@@ -451,16 +463,16 @@ msgid "Replace all"
 msgstr "全部替換"
 
 msgid "Replace the temporary password before accessing your files."
-msgstr "請先修改臨時密碼，再訪問你的檔案。"
+msgstr "請先變更暫時密碼，再存取你的檔案。"
 
 msgid "Reset login"
-msgstr "重置登入"
+msgstr "重設登入"
 
 msgid "Reset owner login"
-msgstr "重置所有者登入"
+msgstr "重設擁有者登入"
 
 msgid "Reset the owner login to the setup-only password and revoke every session and API token?"
-msgstr "確定將所有者登入重置為初始密碼，並撤銷所有會話和 API 權杖？"
+msgstr "確定將擁有者的登入密碼重設為僅供初始設定使用的密碼，並使所有登入工作階段和 API 權杖失效？"
 
 msgid "Restart later"
 msgstr "稍後重啟"
@@ -484,7 +496,7 @@ msgid "Root: "
 msgstr "根目錄："
 
 msgid "Root: expose /"
-msgstr "根目錄：暴露 /"
+msgstr "根目錄：開放存取 /"
 
 msgid "Save"
 msgstr "儲存"
@@ -493,10 +505,10 @@ msgid "Save and close"
 msgstr "儲存並關閉"
 
 msgid "Save changes"
-msgstr "儲存更改"
+msgstr "儲存變更"
 
 msgid "Save changes before closing?"
-msgstr "關閉前儲存更改嗎？"
+msgstr "關閉前儲存變更嗎？"
 
 msgid "Save settings"
 msgstr "儲存設定"
@@ -505,10 +517,10 @@ msgid "Saved. Restart ZenFM to apply the change."
 msgstr "已儲存。重啟 ZenFM 後生效。"
 
 msgid "Saved. The default directory was reset to Home. Restart ZenFM to apply the change."
-msgstr "已儲存。預設目錄已重置為主頁。重啟 ZenFM 後生效。"
+msgstr "已儲存。預設目錄已重設為 ZenFM 主資料夾。請重新啟動 ZenFM 以套用變更。"
 
 msgid "Saved. The startup directory was reset to Home. Restart ZenFM to apply the change."
-msgstr "已儲存。啟動目錄已重設為主目錄。請重新啟動 ZenFM 以套用變更。"
+msgstr "已儲存。登入後開啟的資料夾已重設為 ZenFM 主資料夾。請重新啟動 ZenFM 以套用變更。"
 
 msgid "Scroll to bottom"
 msgstr "捲動到底部"
@@ -543,6 +555,9 @@ msgstr "分享的檔案"
 msgid "Shared links"
 msgstr "分享連結"
 
+msgid "Shared path"
+msgstr "分享路徑"
+
 msgid "Shared with ZenFM"
 msgstr "透過 ZenFM 分享"
 
@@ -550,7 +565,7 @@ msgid "Shares"
 msgstr "分享"
 
 msgid "Show address/QR code"
-msgstr "顯示地址/二維碼"
+msgstr "顯示網址／QR 碼"
 
 msgid "Show hidden files"
 msgstr "顯示隱藏檔案"
@@ -559,13 +574,13 @@ msgid "Show password"
 msgstr "顯示密碼"
 
 msgid "Show QR code"
-msgstr "顯示二維碼"
+msgstr "顯示 QR 碼"
 
 msgid "Sign in"
 msgstr "登入"
 
 msgid "Sign out"
-msgstr "退出登入"
+msgstr "登出"
 
 msgid "Signing in…"
 msgstr "正在登入…"
@@ -583,13 +598,13 @@ msgid "Start ZenFM"
 msgstr "啟動 ZenFM"
 
 msgid "Startup directory"
-msgstr "啟動目錄"
+msgstr "登入後開啟的資料夾"
 
 msgid "Status and address"
 msgstr "狀態與地址"
 
 msgid "Stop waiting for ordinary server requests after this many seconds."
-msgstr "普通伺服器請求等待超過此秒數後即放棄。"
+msgstr "一般伺服器請求超過此秒數仍未收到回應時，便停止等待。"
 
 msgid "Stop ZenFM"
 msgstr "停止 ZenFM"
@@ -618,11 +633,14 @@ msgstr "接收方拒絕了 ZenFM 傳輸。"
 msgid "Theme"
 msgstr "主題"
 
+msgid "This cannot be undone."
+msgstr "這項操作無法復原。"
+
 msgid "This connection is using HTTP. Credentials and file contents may be visible on the network."
-msgstr "當前連線使用 HTTP，賬號資訊和檔案內容可能被網路中的其他人看到。"
+msgstr "目前使用 HTTP 連線，登入憑證和檔案內容可能被同一網路上的其他人看到。"
 
 msgid "This file has unsaved changes."
-msgstr "該檔案有未儲存的更改。"
+msgstr "該檔案有未儲存的變更。"
 
 msgid "This file is too large or unsupported for safe editing."
 msgstr "該檔案過大或格式不受支援，無法安全編輯。"
@@ -655,7 +673,7 @@ msgid "Upload"
 msgstr "上傳"
 
 msgid "Upload a file or create one."
-msgstr "上傳檔案，或新建一個。"
+msgstr "上傳或新增檔案。"
 
 msgid "Upload files"
 msgstr "上傳檔案"
@@ -670,7 +688,7 @@ msgid "Uploading · {{completed}} of {{count}} files complete · {{name}}"
 msgstr "正在上傳 · 已完成 {{completed}} / {{count}} 個檔案 · {{name}}"
 
 msgid "Use Advanced root to expose /. Custom roots cannot contain . or .. components."
-msgstr "如需暴露 /，請使用高階根模式。自定義根目錄不能包含 . 或 .. 路徑片段。"
+msgstr "若要存取裝置的根目錄 /，請開啟「根目錄：開放存取 /」。自訂根目錄的路徑中，任何一段都不能是 . 或 ..。"
 
 msgid "Use an absolute path beginning with /."
 msgstr "請使用以 / 開頭的絕對路徑。"
@@ -693,11 +711,14 @@ msgstr "版本"
 msgid "View address/QR code"
 msgstr "查看網址／QR 碼"
 
+msgid "View"
+msgstr "檢視方式"
+
 msgid "Waiting for a ZenFM sender…"
-msgstr "正在等待 ZenFM 傳送端…"
+msgstr "正在等待對方透過 ZenFM 傳送檔案…"
 
 msgid "Warning: advanced root mode exposes the entire filesystem, including ZenFM state and certificates."
-msgstr "警告：高階根模式會暴露整個檔案系統，包括 ZenFM 的狀態和證書。"
+msgstr "警告：高階根目錄模式會開放存取整個檔案系統，包括 ZenFM 的狀態資料與憑證。"
 
 msgid "Warning: unencrypted HTTP is enabled."
 msgstr "警告：未加密的 HTTP 已啟用。"
@@ -736,7 +757,7 @@ msgid "ZenFM started."
 msgstr "ZenFM 已啟動。"
 
 msgid "ZenFM stopped after inactivity."
-msgstr "ZenFM 因空閒超時而停止。"
+msgstr "ZenFM 已因閒置逾時而停止。"
 
 msgid "ZenFM stopped."
 msgstr "ZenFM 已停止。"

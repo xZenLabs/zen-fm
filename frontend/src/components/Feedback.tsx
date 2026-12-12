@@ -9,5 +9,5 @@ export function LoadingPane() {
 export function ErrorPane({ error, retry }: { error: unknown; retry?: () => void }) {
   const { t } = useTranslation()
   const message = error instanceof Error ? error.message : t('common.error')
-  return <Alert severity="error" action={retry ? <Button color="inherit" onClick={retry}>Retry</Button> : undefined}>{message}</Alert>
+  return <Alert severity="error" action={retry ? <Button color="inherit" onClick={retry}>{t('common.retry')}</Button> : undefined}>{message}</Alert>
 }
